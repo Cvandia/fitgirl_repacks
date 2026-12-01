@@ -47,25 +47,25 @@ uv 会自动创建并使用 `.venv`，Python 版本由 `.python-version` 指定�
 
 ## 📊 数据说明
 - 数据来源：[FitGirl Repacks](https://fitgirl-repacks.site/)
-- 当前数据更新时间：`2026-11-29`
-- 当前收录数量：`6975` 款游戏
+- 当前数据更新时间：`2026-12-01`
+- 当前收录数量：`6978` 款游戏
 - 首页默认加载与本次抓取对应的 CSV 数据
 - “热门推荐”来自 `data/popular-repacks.json`
 
 README 下方的更新列表由抓取程序根据最近获取到的数据自动生成，展示最新收录的 10 条记录。
 
 ## 🔄 更新
-最后更新时间 `2026-11-29`，共 `6975` 款游戏。
-- Toto’s Journey – v1.0.8.0
-- The Strange City – v1.1
-- Tape to Tape – v1.0.0-CS 13980
-- Nightmare Frontier: Complete Bundle, v1.1.0.1814 + DLC
-- Queen’s Domain – v1.01.00
-- Tokyo Xtreme Racer – v1.6.1 + 4 DLCs/Bonuses
-- Blitzkrieg 3: Deluxe Edition – Build 26763333 + All DLCs
-- Serious Sam Fusion – v791116
-- Flick
+最后更新时间 `2026-12-01`，共 `6978` 款游戏。
 - Ascend to ZERO: Deluxe Edition, MS Store v1.3.0.0 + 3 DLCs/Bonuses
+- Deadly Days: Roadtrip
+- Hotel Architect – v1.1.0.15 + DLC
+- Hope in the City – v1.1.0.0
+- Enotria: The Last Song – v1.011.29684
+- WE ARE FOOTBALL 2027 – v4.04
+- Tunguska: The Visitation – Complete Collectors’ Edition, v1.98-1 + 7 DLCs
+- Virtue and a Sledgehammer – v1.0.0r6373
+- Railroad Corporation 2 – v1.0.21101 + 2 DLCs
+- Appulse – v1.00.01
 - ……
 
 ## 🤖 自动更新
