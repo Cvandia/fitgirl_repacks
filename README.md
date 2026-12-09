@@ -47,25 +47,25 @@ uv 会自动创建并使用 `.venv`，Python 版本由 `.python-version` 指定�
 
 ## 📊 数据说明
 - 数据来源：[FitGirl Repacks](https://fitgirl-repacks.site/)
-- 当前数据更新时间：`2026-12-05`
-- 当前收录数量：`6983` 款游戏
+- 当前数据更新时间：`2026-12-09`
+- 当前收录数量：`6995` 款游戏
 - 首页默认加载与本次抓取对应的 CSV 数据
 - “热门推荐”来自 `data/popular-repacks.json`
 
 README 下方的更新列表由抓取程序根据最近获取到的数据自动生成，展示最新收录的 10 条记录。
 
 ## 🔄 更新
-最后更新时间 `2026-12-05`，共 `6983` 款游戏。
-- Grand Theft Auto VI – v1.0.2.1 Xbox Series Recompile + Americas Launcher
-- Warhammer 40,000: Dawn of War IV
-- Dungeon Defenders: Ultimate Collection – v10.10.0 + 51 DLCs
-- Taenera’s Offer – v1.0.0.7
-- Forbidden Solitaire: Deluxe Edition – v1.08 + 2 DLCs/Bonuses
-- Annihilated + Bonus OST
-- Eastern Era – v1.3.8 + Bonus OST
-- Astro Bot – v1.019.000 (Recompiled for PC v1.2.33)
-- The Boss Gangster: Criminal Empire – v1.0.2
-- Mutant Football League 2 – Build 26226769 + 2 DLCs
+最后更新时间 `2026-12-09`，共 `6995` 款游戏。
+- Thief: The Dark Project Remastered
+- Poop Killer: The Golden Fart – Deluxe Edition + Bonus OST
+- Cities: Skylines II – Ultimate Edition, v1.7.0f1 + 32 DLCs + Bonus OSTs
+- Flashpoint Campaigns: Cold War – v3.1.0.10962s + DLC
+- Forever Skies: Deluxe Edition – v1.3.1 Build #46682 + 9 DLCs/Bonuses
+- DRAGON QUEST MONSTERS: The Withered World – Digital Deluxe Edition, v1.0.1.0 + 19 DLCs
+- Dreadful River – v1.1.1.0 + Bonus OST
+- Rayman Legends Retold + CrackFix + SaveFix
+- Minecraft Dungeons II – v1.2.2.0 + 3 DLCs
+- After the Wane + Bonus OST
 - ……
 
 ## 🤖 自动更新
