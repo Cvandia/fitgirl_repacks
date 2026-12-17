@@ -47,25 +47,25 @@ uv 会自动创建并使用 `.venv`，Python 版本由 `.python-version` 指定�
 
 ## 📊 数据说明
 - 数据来源：[FitGirl Repacks](https://fitgirl-repacks.site/)
-- 当前数据更新时间：`2026-12-09`
-- 当前收录数量：`6995` 款游戏
+- 当前数据更新时间：`2026-12-17`
+- 当前收录数量：`7012` 款游戏
 - 首页默认加载与本次抓取对应的 CSV 数据
 - “热门推荐”来自 `data/popular-repacks.json`
 
 README 下方的更新列表由抓取程序根据最近获取到的数据自动生成，展示最新收录的 10 条记录。
 
 ## 🔄 更新
-最后更新时间 `2026-12-09`，共 `6995` 款游戏。
-- Thief: The Dark Project Remastered
-- Poop Killer: The Golden Fart – Deluxe Edition + Bonus OST
-- Cities: Skylines II – Ultimate Edition, v1.7.0f1 + 32 DLCs + Bonus OSTs
-- Flashpoint Campaigns: Cold War – v3.1.0.10962s + DLC
-- Forever Skies: Deluxe Edition – v1.3.1 Build #46682 + 9 DLCs/Bonuses
-- DRAGON QUEST MONSTERS: The Withered World – Digital Deluxe Edition, v1.0.1.0 + 19 DLCs
-- Dreadful River – v1.1.1.0 + Bonus OST
-- Rayman Legends Retold + CrackFix + SaveFix
-- Minecraft Dungeons II – v1.2.2.0 + 3 DLCs
-- After the Wane + Bonus OST
+最后更新时间 `2026-12-17`，共 `7012` 款游戏。
+- Night Machine + Bonus OST
+- Town to City: Deluxe Bundle – v1.1 (11260M) + 3 DLCs/Bonuses
+- Terralysia – v1.0.0.2523
+- 4:AM
+- CRYMELIGHT + 3 DLCs
+- BioShock 2: Legacy Edition – v1.0.29840
+- Pubes – v1.0.8
+- Cozy Game Restoration + Bonus Soundtrack
+- Wartales: The Mercenaries Edition – v1.0.49836 + 10 DLCs/Bonuses
+- Book Nook – v011226 + Bonus Artbook
 - ……
 
 ## 🤖 自动更新
