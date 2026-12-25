@@ -47,25 +47,25 @@ uv 会自动创建并使用 `.venv`，Python 版本由 `.python-version` 指定�
 
 ## 📊 数据说明
 - 数据来源：[FitGirl Repacks](https://fitgirl-repacks.site/)
-- 当前数据更新时间：`2026-12-17`
-- 当前收录数量：`7012` 款游戏
+- 当前数据更新时间：`2026-12-25`
+- 当前收录数量：`7023` 款游戏
 - 首页默认加载与本次抓取对应的 CSV 数据
 - “热门推荐”来自 `data/popular-repacks.json`
 
 README 下方的更新列表由抓取程序根据最近获取到的数据自动生成，展示最新收录的 10 条记录。
 
 ## 🔄 更新
-最后更新时间 `2026-12-17`，共 `7012` 款游戏。
-- Night Machine + Bonus OST
-- Town to City: Deluxe Bundle – v1.1 (11260M) + 3 DLCs/Bonuses
-- Terralysia – v1.0.0.2523
-- 4:AM
-- CRYMELIGHT + 3 DLCs
-- BioShock 2: Legacy Edition – v1.0.29840
-- Pubes – v1.0.8
-- Cozy Game Restoration + Bonus Soundtrack
-- Wartales: The Mercenaries Edition – v1.0.49836 + 10 DLCs/Bonuses
-- Book Nook – v011226 + Bonus Artbook
+最后更新时间 `2026-12-25`，共 `7023` 款游戏。
+- CarX Street: Year One Edition, v1.17.0 + 9 DLCs
+- Sanitarium Enhanced
+- High On Life 2, v266656 + Pre-order Bonus DLC
+- Funeral for the Sun + Bonus OST
+- STAR WARS: Battlefront (2015) – v1.16.9047 (Denuvoless) + 2 Bonus OSTs
+- Handmancers – v1.0.1
+- Battlefield 1 – Build 27067632 (Denuvoless)
+- Jyoka: Castle Town
+- TROUBLESHOOTER: Complete Collection – Build 27224975 + 20 DLCs/Bonuses
+- PBA Pro Bowling 2027: Legend Edition – v1.1.2 + 5 DLCs
 - ……
 
 ## 🤖 自动更新
